@@ -1,0 +1,13 @@
+.my-icon {
+  cursor: pointer;
+}
+
+.my-icon:hover {
+  color: hsl(354, 72%, 80%);
+}
+
+.edit-mode {
+  color: #ccc;
+}
+
+/*# sourceMappingURL=main.css.map */
